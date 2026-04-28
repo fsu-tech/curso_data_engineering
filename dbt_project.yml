@@ -1,0 +1,14 @@
+name: 'curso_data_engineering'
+version: '1.0'
+config-version: 2
+
+profile: 'default'
+
+models:
+  curso_data_engineering:
+    bronze:
+      +schema: BRONZE
+    silver:
+      +schema: SILVER
+    gold:
+      +schema: GOLD
